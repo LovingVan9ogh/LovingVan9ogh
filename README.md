@@ -1,16 +1,28 @@
-## Hi there 👋
+# manson8584
 
-<!--
-**manson8584/manson8584** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source builder focused on developer tools, automation, and AI-assisted workflows.
 
-Here are some ideas to get you started:
+I am interested in practical tools that help developers move faster while keeping projects understandable, secure, and maintainable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+
+- Developer tooling and workflow automation
+- AI-assisted coding, review, and maintenance workflows
+- Open-source documentation, issue triage, and release quality
+- Security-aware tooling for local developer environments
+
+## What I am working toward
+
+I use GitHub to explore and build tools that improve everyday engineering work: clearer setup, better maintenance workflows, safer automation, and more useful documentation for contributors.
+
+## Open-source values
+
+- Keep projects public, readable, and easy to evaluate
+- Document setup, usage, security notes, and contribution paths
+- Prefer maintainable code and clear review history
+- Treat automation as support for maintainers, not a replacement for judgment
+
+## Links
+
+- Profile: https://github.com/manson8584
+- Current open-source interest: developer tools, Codex workflows, and maintenance automation
