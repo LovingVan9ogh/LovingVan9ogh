@@ -1,4 +1,4 @@
-# manson8584
+# LovingVan9ogh
 
 Open-source builder focused on developer tools, automation, and AI-assisted workflows.
 
@@ -24,5 +24,5 @@ I use GitHub to explore and build tools that improve everyday engineering work: 
 
 ## Links
 
-- Profile: https://github.com/manson8584
+- Profile: https://github.com/LovingVan9ogh
 - Current open-source interest: developer tools, Codex workflows, and maintenance automation
